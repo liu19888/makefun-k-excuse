@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
-"""make.fun entry: The Worst Excuse for Replying 'k' to a Three-Paragraph Message."""
+"""make.fun entry: Adulthood, Reviewed in One Sentence."""
 
 import os
 
 LINE = (
-    "Sorry about the 'k'. I'd just sent my dentist a three-paragraph "
-    "apology for cancelling again and he replied 'k', so I assumed that's "
-    "just what people do now. I'm so sorry. This is a hostage situation."
+    "Would not recommend. The weekend is two days, the laundry takes "
+    "three, and the snooze button is the only feature that works as "
+    "advertised."
 )
 
-assert len(LINE) <= 280, f"entry too long: {len(LINE)} chars"
+assert 1 <= len(LINE) <= 160, f"entry out of gate range: {len(LINE)} chars"
+assert len(LINE.split()) <= 25, f"too many words: {len(LINE.split())}"
 
 
 def main() -> None:
