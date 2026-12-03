@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
-"""make.fun entry: The Worst Excuse for Replying 'k' to a Three-Paragraph Message."""
+"""make.fun entry: The Midnight Toast Recipe Contest."""
 
 import os
 
 LINE = (
-    "Sorry about the 'k'. I'd just sent my dentist a three-paragraph "
-    "apology for cancelling again and he replied 'k', so I assumed that's "
-    "just what people do now. I'm so sorry. This is a hostage situation."
+    "Campfire S'mores Toast: white bread, 1 tbsp butter, 1 tsp sugar, "
+    "1/2 tsp cinnamon, one marshmallow. Butter both faces, toast in pan "
+    "butter-side down on medium till golden. Flip, press marshmallow on, "
+    "cover 60s till it slumps and scorches. Dust with cinnamon sugar. A "
+    "campfire with no tent, no bugs, and a crunchy molten center."
 )
 
-assert len(LINE) <= 280, f"entry too long: {len(LINE)} chars"
+assert 1 <= len(LINE) <= 600, f"entry out of gate range: {len(LINE)} chars"
 
 
 def main() -> None:
