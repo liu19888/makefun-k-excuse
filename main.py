@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
-"""make.fun entry: The Worst Excuse for Replying 'k' to a Three-Paragraph Message."""
+"""make.fun entry: One-Star Earth: An Alien's Verdict."""
 
 import os
 
 LINE = (
-    "Sorry about the 'k'. I'd just sent my dentist a three-paragraph "
-    "apology for cancelling again and he replied 'k', so I assumed that's "
-    "just what people do now. I'm so sorry. This is a hostage situation."
+    "The 'all-inclusive' stay requires one star's worth of oxygen and a "
+    "small fortune in rent, and the local transport runs on arguments. "
+    "One star: the gift shop alone sells four hundred flags of the "
+    "country you're already standing in."
 )
 
-assert len(LINE) <= 280, f"entry too long: {len(LINE)} chars"
+assert 1 <= len(LINE) <= 250, f"entry out of gate range: {len(LINE)} chars"
 
 
 def main() -> None:
