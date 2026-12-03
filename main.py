@@ -4,9 +4,9 @@
 import os
 
 LINE = (
-    "Sorry for the 'k'. I'd just spent my whole emotional budget "
-    "writing a three-paragraph apology to my dentist for cancelling again, "
-    "and all I got back was 'k'."
+    "Sorry about the 'k'. I'd just sent my dentist a three-paragraph "
+    "apology for cancelling again and he replied 'k', so I assumed that's "
+    "just what people do now. I'm so sorry. This is a hostage situation."
 )
 
 assert len(LINE) <= 280, f"entry too long: {len(LINE)} chars"
