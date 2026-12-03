@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""make.fun entry: The Worst Excuse for Replying 'k' to a Three-Paragraph Message."""
+"""make.fun entry: The One Percent Excuse — a dying laptop's last words."""
 
 import os
 
 LINE = (
-    "Sorry about the 'k'. I'd just sent my dentist a three-paragraph "
-    "apology for cancelling again and he replied 'k', so I assumed that's "
-    "just what people do now. I'm so sorry. This is a hostage situation."
+    "I know I'm at one percent, but I refuse to die with 47 Safari tabs "
+    "open. A laptop's last words should be dignified, like a soldier's. "
+    "Tell my charger I tried. Tell my charger... nothing. He never tried."
 )
 
 assert len(LINE) <= 280, f"entry too long: {len(LINE)} chars"
