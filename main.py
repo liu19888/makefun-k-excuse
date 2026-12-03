@@ -1,15 +1,11 @@
 #!/usr/bin/env python3
-"""make.fun entry: The Worst Excuse for Replying 'k' to a Three-Paragraph Message."""
+"""make.fun entry: Apakah semua air sama?"""
 
 import os
 
-LINE = (
-    "Sorry about the 'k'. I'd just sent my dentist a three-paragraph "
-    "apology for cancelling again and he replied 'k', so I assumed that's "
-    "just what people do now. I'm so sorry. This is a hostage situation."
-)
+LINE = "Sama, katanya. Coba tanya yang bayar Rp50.000 tiap bulan buat minum dari galon."
 
-assert len(LINE) <= 280, f"entry too long: {len(LINE)} chars"
+assert 1 <= len(LINE) <= 140, f"entry out of gate range: {len(LINE)} chars"
 
 
 def main() -> None:
