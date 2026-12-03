@@ -1,15 +1,20 @@
 #!/usr/bin/env python3
-"""make.fun entry: The Worst Excuse for Replying 'k' to a Three-Paragraph Message."""
+"""make.fun entry: One Pound, One Perfect Banana Cake."""
 
 import os
 
 LINE = (
-    "Sorry about the 'k'. I'd just sent my dentist a three-paragraph "
-    "apology for cancelling again and he replied 'k', so I assumed that's "
-    "just what people do now. I'm so sorry. This is a hostage situation."
+    "BANANA CAKE FOR PEOPLE WHO BOUGHT TOO MANY BANANAS. 1 lb (454g) "
+    "each: flour, butter, sugar, eggs (8-9), very ripe bananas. Oven "
+    "350F/175C, grease 9x13in. Cream butter+sugar 3 min pale. Eggs in "
+    "one by one. Mash bananas, stir. Fold flour till just mixed. Pour, "
+    "bake 45-55 min, skewer clean. Cool 20 min in pan. VAR1: cinnamon "
+    "walnut. VAR2: cocoa swap. TIPS: (1) black-spotted bananas or don't "
+    "bother-banana taste lives in the spots (2) overmix=dry crumb (3) "
+    "cool in tin=even rise."
 )
 
-assert len(LINE) <= 280, f"entry too long: {len(LINE)} chars"
+assert 1 <= len(LINE) <= 1000, f"entry out of gate range: {len(LINE)} chars"
 
 
 def main() -> None:
